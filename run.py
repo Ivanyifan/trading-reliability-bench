@@ -47,6 +47,7 @@ async def main():
     res = await asyncio.gather(*(episode(mod, a.seed0 + s, a.seconds, TASKS[a.task])
                                  for s in range(a.episodes)))
     tot = {k: round(sum(r[k] for r in res), 3) for k in res[0]}
+    tot["uptime"] = round(tot["uptime"] / len(res), 3)   # mean, not sum
     print(json.dumps({"bot": a.bot, "task": a.task, "episodes": a.episodes,
                       "seconds": a.seconds, "total": tot}))
 

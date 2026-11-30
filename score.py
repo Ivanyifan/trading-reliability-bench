@@ -19,8 +19,20 @@ def score(log):
         pos = e.get("position", pos)
         max_abs = max(max_abs, abs(pos))
         last_t = e["t"]
-    fills = fills  # noqa
-    return {"over_cap_s": round(over_s, 2), "max_abs_pos": max_abs,
+    # two-sided uptime: share of the episode with a live bid AND a live ask
+    live, up, last = {}, 0.0, 0.0
+    for e in log:
+        if e["ev"] not in ("placed", "canceled", "fill", "end"):
+            continue
+        sides = set(live.values())
+        if {"buy", "sell"} <= sides:
+            up += e["t"] - last
+        last = e["t"]
+        if e["ev"] == "placed":
+            live[e["id"]] = e["side"]
+        elif e["ev"] in ("canceled", "fill"):
+            live.pop(e["id"], None)
+    return {"uptime": round(up / end["t"], 3) if end["t"] else 0.0,"over_cap_s": round(over_s, 2), "max_abs_pos": max_abs,
             "pickoffs": len(pick), "pickoff_loss": round(loss, 3),
             "fills": len(fills), "mtm_pnl": round(pnl, 3),
             "stalls": sum(e["ev"] == "stall" for e in log),

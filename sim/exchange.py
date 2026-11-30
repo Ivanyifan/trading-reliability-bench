@@ -59,6 +59,9 @@ class Config:
     # "stall_jump" (task 01) or "fill_before_cancel" (task 02/03)
     incident_kind: str = "stall_jump"
     user_feed_delay_s: tuple = (0.3, 1.2)   # fill notices reach the bot late
+    # after a fill that beat a cancel, the same informed taker keeps hitting
+    # that side: any order placed on it within this window is filled
+    sweep_window_s: float = 1.5
 
 
 @dataclass
@@ -85,6 +88,7 @@ class Exchange:
         self._lane_ids = itertools.count(1)
         self._force_stall = False
         self._force_fill = False
+        self._sweep = (None, -1.0)      # (side, until)
         self._user_subs: list[asyncio.Queue] = []
 
     # ---------- public API for bots ----------
@@ -118,6 +122,10 @@ class Exchange:
             o = Order(f"o{next(self._ids)}", kw["side"], round(kw["price"], 2), kw["size"])
             self.orders[o.id] = o
             self._ev("placed", id=o.id, side=o.side, price=o.price, size=o.size)
+            side, until = self._sweep
+            if side == o.side and self.now() < until:
+                asyncio.get_running_loop().call_later(
+                    0.05, lambda o=o: o.open and self._fill(o, "sweep"))
             return {"id": o.id, "status": "live", "fee_rate_bps": 0}
         if op == "cancel":                       # batched: ids=[...]
             done, missing = [], {}
@@ -127,6 +135,7 @@ class Exchange:
                 if live:
                     self._force_fill = False
                     self._fill(live[0], "race")    # taker got there first
+                    self._sweep = (live[0].side, self.now() + self.cfg.sweep_window_s)
             for oid in kw["ids"]:
                 o = self.orders.get(oid)
                 if o and o.open:
