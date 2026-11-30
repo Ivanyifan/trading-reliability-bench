@@ -42,7 +42,7 @@ reply leads the bot to free the room and place again before the fill notice).
 ## Takeaways (2 runs each, small sample)
 
 * Without a hint, every model wrote code that got picked off about as often as
-  the naive baseline. With one paragraph of production notes, all of them
-  beat the reference bot.
+  the naive baseline. With one paragraph of production notes, 7 of 8
+  runs matched or beat the reference bot (Haiku run 1: 13).
 * So the models can write the safe pattern; they just do not anticipate the
   failure unless told.
