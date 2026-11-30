@@ -1,0 +1,5 @@
+2026-11-30, 10 episodes x 120 s, scripted incident every 15 s (stall 1.5 s, jump 6c 0.3 s later), plus random stalls 1/175
+naive_bot : pickoffs 37, pickoff loss 14.07, fills 491, mtm pnl 86.21
+lanes_bot : pickoffs 15, pickoff loss  6.25, fills 490, mtm pnl 123.15
+lanes_bot remaining pickoffs (checked on a no-incident run): all on orders 0.05-0.4 s old, no stall nearby -> places that land right at a jump (task 12), not stuck cancels.
+Note: with only random stalls (no scripted incident) 20 x 180 s gave naive 2 pickoffs vs lanes 15 -> random stalls alone are too rare to separate bots; scripted incidents are needed.
