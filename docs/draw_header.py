@@ -1,6 +1,6 @@
-"""Render docs/img/header.svg from /tmp/claude-0/header_log.json (one real episode)."""
+"""Render docs/img/header.svg from header_log.json (written by make_header.py) (one real episode)."""
 import json, sys
-L = json.load(open(sys.argv[1] if len(sys.argv) > 1 else "/tmp/claude-0/header_log.json"))
+L = json.load(open(sys.argv[1] if len(sys.argv) > 1 else "header_log.json"))
 stall = next(e for e in L if e["ev"] == "stall")
 T0, T1 = stall["t"] - 4.0, stall["t"] + 2.2
 W, H, PADL, PADR, PADT, PADB = 1600, 640, 90, 60, 120, 70

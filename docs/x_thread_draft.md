@@ -23,8 +23,8 @@ So the models know the safe pattern (cancels on their own connections, hedged re
 
 5/
 Every task comes from a real incident on my own small trading system. Scoring is in money, not unit tests. Simulator, tasks, and all 56 bots the agents wrote are public:
-[repo link]
-Write-up: [blog link]
+https://github.com/Ivanyifan/trading-reliability-bench
+Write-up: https://ivanyifan.github.io/trading-reliability-bench/
 
 6/
 Honest caveats: one vendor so far, 5 runs per cell, and one task (fill-during-cancel) where every model already did fine. Other agents next. Bring your own bot: `python run.py my_bot.py --task t01`

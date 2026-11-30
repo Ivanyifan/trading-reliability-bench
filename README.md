@@ -18,8 +18,10 @@ The exchange:
 Scores: how often the bot is picked off and what it cost, how long it sits
 over its position limit, and whether it recovers on its own.
 
-> Status: early draft. 2 of 15 tasks are runnable (`t01`, `t02`); see
-> [TASKS.md](TASKS.md).
+> Status: early. 2 of 15 tasks are runnable (`t01`, `t02`); see
+> [TASKS.md](TASKS.md). First results and write-up:
+> [blog post](https://ivanyifan.github.io/trading-reliability-bench/) ·
+> [results/claude_2026-11-30](results/claude_2026-11-30/).
 
 ## 1. Test your own bot
 
@@ -60,7 +62,14 @@ The gap between plain and hinted scores is the interesting number: it shows
 whether an agent anticipates production failures or only handles the ones it
 is told about.
 
-## Baseline numbers (draft, 10 episodes x 120 s)
+## First results (Claude models, task 01, 5 runs each)
+
+![pick-offs per run](docs/img/t01_results.png)
+
+Median times picked off, plain prompt vs hinted prompt: Fable 5.2 27 -> 1,
+Opus 5.5 55 -> 0, Sonnet 5.5 29 -> 1, Haiku 5.5 42 -> 2. Naive baseline 35.
+
+## Baseline numbers (first pass, 10 episodes x 120 s)
 
 | task | bot | pick-offs | pick-off loss | seconds over cap |
 |------|-----|-----------|---------------|------------------|
@@ -79,3 +88,7 @@ score.py             money-based scoring of an episode log
 run.py               run a bot on N seeded episodes of a task
 results/             baseline and agent scores
 ```
+
+## License
+
+MIT

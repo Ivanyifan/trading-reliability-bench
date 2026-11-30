@@ -17,5 +17,5 @@ async def main():
         picks = [e for e in ex.log if e["ev"] == "fill" and e["why"] == "pickoff"]
         return (len(picks), ex.log)
     best = max(await asyncio.gather(*(one(s) for s in range(1000, 1006))), key=lambda r: r[0])
-    json.dump(best[1], open("/tmp/claude-0/header_log.json", "w"))
+    json.dump(best[1], open("header_log.json", "w"))
 asyncio.run(main())
