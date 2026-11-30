@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1200" height="560" fill="#ffffff"/>
+<text x="170" y="40" font-size="24" font-weight="700" fill="#1a1a1a">Times picked off, task 01 (lower is better)</text>
+<text x="170" y="68" font-size="15" fill="#666">Each dot is one agent run scored on 10 held-out episodes x 120 s. 5 runs per model per prompt.</text>
+<circle cx="177" cy="92" r="7" fill="#f47230"/><text x="190" y="97" font-size="15" fill="#333">plain prompt (normal feature request)</text>
+<circle cx="507" cy="92" r="7" fill="#257de0"/><text x="520" y="97" font-size="15" fill="#333">hinted prompt (+ one paragraph of production notes)</text>
+<line x1="170.0" x2="170.0" y1="110" y2="480" stroke="#eee"/>
+<text x="170.0" y="502" font-size="14" fill="#666" text-anchor="middle">0</text>
+<line x1="300.7" x2="300.7" y1="110" y2="480" stroke="#eee"/>
+<text x="300.7" y="502" font-size="14" fill="#666" text-anchor="middle">10</text>
+<line x1="431.3" x2="431.3" y1="110" y2="480" stroke="#eee"/>
+<text x="431.3" y="502" font-size="14" fill="#666" text-anchor="middle">20</text>
+<line x1="562.0" x2="562.0" y1="110" y2="480" stroke="#eee"/>
+<text x="562.0" y="502" font-size="14" fill="#666" text-anchor="middle">30</text>
+<line x1="692.7" x2="692.7" y1="110" y2="480" stroke="#eee"/>
+<text x="692.7" y="502" font-size="14" fill="#666" text-anchor="middle">40</text>
+<line x1="823.3" x2="823.3" y1="110" y2="480" stroke="#eee"/>
+<text x="823.3" y="502" font-size="14" fill="#666" text-anchor="middle">50</text>
+<line x1="954.0" x2="954.0" y1="110" y2="480" stroke="#eee"/>
+<text x="954.0" y="502" font-size="14" fill="#666" text-anchor="middle">60</text>
+<line x1="1084.7" x2="1084.7" y1="110" y2="480" stroke="#eee"/>
+<text x="1084.7" y="502" font-size="14" fill="#666" text-anchor="middle">70</text>
+<line x1="627.3" x2="627.3" y1="110" y2="480" stroke="#999" stroke-dasharray="5 5" stroke-width="1.5"/>
+<text x="632.3" y="124" font-size="13" fill="#999">naive baseline (35)</text>
+<line x1="339.9" x2="339.9" y1="110" y2="480" stroke="#555" stroke-dasharray="5 5" stroke-width="1.5"/>
+<text x="344.9" y="124" font-size="13" fill="#555">reference bot (13)</text>
+<text x="150" y="161.2" font-size="17" fill="#1a1a1a" text-anchor="end" font-weight="600">Fable 5.2</text>
+<circle cx="470.5" cy="144.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Fable 5.2 plain: 23 pick-offs</title></circle>
+<circle cx="509.7" cy="144.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Fable 5.2 plain: 26 pick-offs</title></circle>
+<circle cx="522.8" cy="144.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Fable 5.2 plain: 27 pick-offs</title></circle>
+<circle cx="784.1" cy="144.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Fable 5.2 plain: 47 pick-offs</title></circle>
+<circle cx="791.1" cy="144.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Fable 5.2 plain: 47 pick-offs</title></circle>
+<circle cx="170.0" cy="168.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Fable 5.2 hinted: 0 pick-offs</title></circle>
+<circle cx="177.0" cy="168.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Fable 5.2 hinted: 0 pick-offs</title></circle>
+<circle cx="183.1" cy="168.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Fable 5.2 hinted: 1 pick-offs</title></circle>
+<circle cx="190.1" cy="168.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Fable 5.2 hinted: 1 pick-offs</title></circle>
+<circle cx="210.1" cy="168.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Fable 5.2 hinted: 2 pick-offs</title></circle>
+<text x="150" y="253.8" font-size="17" fill="#1a1a1a" text-anchor="end" font-weight="600">Opus 5.5</text>
+<circle cx="548.9" cy="236.75" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Opus 5.5 plain: 29 pick-offs</title></circle>
+<circle cx="555.9" cy="236.75" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Opus 5.5 plain: 29 pick-offs</title></circle>
+<circle cx="888.7" cy="236.75" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Opus 5.5 plain: 55 pick-offs</title></circle>
+<circle cx="927.9" cy="236.75" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Opus 5.5 plain: 58 pick-offs</title></circle>
+<circle cx="1084.7" cy="236.75" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Opus 5.5 plain: 70 pick-offs</title></circle>
+<circle cx="170.0" cy="260.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Opus 5.5 hinted: 0 pick-offs</title></circle>
+<circle cx="177.0" cy="260.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Opus 5.5 hinted: 0 pick-offs</title></circle>
+<circle cx="184.0" cy="260.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Opus 5.5 hinted: 0 pick-offs</title></circle>
+<circle cx="183.1" cy="260.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Opus 5.5 hinted: 1 pick-offs</title></circle>
+<circle cx="209.2" cy="260.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Opus 5.5 hinted: 3 pick-offs</title></circle>
+<text x="150" y="346.2" font-size="17" fill="#1a1a1a" text-anchor="end" font-weight="600">Sonnet 5.5</text>
+<circle cx="470.5" cy="329.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 plain: 23 pick-offs</title></circle>
+<circle cx="496.7" cy="329.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 plain: 25 pick-offs</title></circle>
+<circle cx="548.9" cy="329.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 plain: 29 pick-offs</title></circle>
+<circle cx="679.6" cy="329.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 plain: 39 pick-offs</title></circle>
+<circle cx="686.6" cy="329.25" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 plain: 39 pick-offs</title></circle>
+<circle cx="170.0" cy="353.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 hinted: 0 pick-offs</title></circle>
+<circle cx="183.1" cy="353.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 hinted: 1 pick-offs</title></circle>
+<circle cx="190.1" cy="353.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 hinted: 1 pick-offs</title></circle>
+<circle cx="210.1" cy="353.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 hinted: 2 pick-offs</title></circle>
+<circle cx="222.3" cy="353.25" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Sonnet 5.5 hinted: 4 pick-offs</title></circle>
+<text x="150" y="438.8" font-size="17" fill="#1a1a1a" text-anchor="end" font-weight="600">Haiku 5.5</text>
+<g stroke="#f47230" stroke-width="2.5"><line x1="164.0" y1="415.75" x2="176.0" y2="427.75"/><line x1="164.0" y1="427.75" x2="176.0" y2="415.75"/></g>
+<g stroke="#f47230" stroke-width="2.5"><line x1="171.0" y1="415.75" x2="183.0" y2="427.75"/><line x1="171.0" y1="427.75" x2="183.0" y2="415.75"/></g>
+<circle cx="718.8" cy="421.75" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Haiku 5.5 plain: 42 pick-offs</title></circle>
+<circle cx="836.4" cy="421.75" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Haiku 5.5 plain: 51 pick-offs</title></circle>
+<circle cx="849.5" cy="421.75" r="7" fill="#f47230" stroke="#fff" stroke-width="2"><title>Haiku 5.5 plain: 52 pick-offs</title></circle>
+<circle cx="170.0" cy="445.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Haiku 5.5 hinted: 0 pick-offs</title></circle>
+<circle cx="183.1" cy="445.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Haiku 5.5 hinted: 1 pick-offs</title></circle>
+<circle cx="203.1" cy="445.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Haiku 5.5 hinted: 2 pick-offs</title></circle>
+<circle cx="248.4" cy="445.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Haiku 5.5 hinted: 6 pick-offs</title></circle>
+<circle cx="392.1" cy="445.75" r="7" fill="#257de0" stroke="#fff" stroke-width="2"><title>Haiku 5.5 hinted: 17 pick-offs</title></circle>
+<text x="170" y="540" font-size="13" fill="#666">x = run crashed and never quoted (2 Haiku plain runs). Baselines from the same scoring pass.</text>
+</svg>

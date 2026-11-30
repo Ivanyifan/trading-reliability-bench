@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1200" height="520" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="700" fill="#1a1a1a">Why one connection loses money</text>
+<text x="40" y="70" font-size="15" fill="#666">A connection serves one request at a time. When one request stalls, the cancel behind it waits too.</text>
+<!-- time axis marks -->
+<g font-size="13" fill="#888">
+<text x="200" y="110">0 s</text><text x="440" y="110">0.5 s</text><text x="680" y="110">1.0 s</text><text x="920" y="110">1.5 s</text>
+</g>
+<g stroke="#eee"><line x1="200" x2="200" y1="118" y2="392"/><line x1="440" x2="440" y1="118" y2="392"/><line x1="680" x2="680" y1="118" y2="392"/><line x1="920" x2="920" y1="118" y2="392"/></g>
+<!-- jump -->
+<line x1="330" x2="330" y1="118" y2="392" stroke="#1a1a1a" stroke-dasharray="5 5"/>
+<text x="336" y="134" font-size="14" fill="#1a1a1a">price jumps</text>
+<line x1="490" x2="490" y1="118" y2="392" stroke="#d03b3b" stroke-dasharray="5 5"/>
+<text x="496" y="134" font-size="14" fill="#d03b3b">fast trader takes stale quotes</text>
+<!-- panel A -->
+<text x="40" y="190" font-size="16" font-weight="600" fill="#1a1a1a">One connection</text>
+<text x="40" y="212" font-size="13" fill="#666">(typical first attempt)</text>
+<rect x="200" y="172" width="740" height="36" rx="4" fill="#fde3d6"/>
+<text x="212" y="196" font-size="14" fill="#7a2c06">place (stalled 1.5 s)</text>
+<rect x="944" y="172" width="70" height="36" rx="4" fill="#f47230"/>
+<text x="950" y="196" font-size="14" fill="#ffffff">cancel</text>
+<text x="1020" y="196" font-size="14" fill="#d03b3b">too late</text>
+<text x="350" y="236" font-size="13" fill="#7a2c06">cancel is ready here, but queued behind the stalled place</text>
+<!-- panel B -->
+<text x="40" y="276" font-size="16" font-weight="600" fill="#1a1a1a">Cancels on their own connections + hedged resend</text>
+<text x="188" y="320" font-size="12" fill="#888" text-anchor="end">orders</text>
+<rect x="200" y="300" width="740" height="30" rx="4" fill="#d6e7fb"/>
+<text x="212" y="320" font-size="14" fill="#0e3d7e">place (stalled 1.5 s), does not block anything</text>
+<text x="188" y="370" font-size="12" fill="#888" text-anchor="end">cancel A</text>
+<rect x="345" y="350" width="40" height="30" rx="4" fill="#257de0"/>
+<text x="392" y="370" font-size="14" fill="#0e3d7e">cancel gone in ~60 ms, before the trader arrives</text>
+<text x="188" y="420" font-size="12" fill="#888" text-anchor="end">cancel B</text>
+<text x="200" y="420" font-size="13" fill="#666">if cancel A gets no answer in 0.15 s, send the same cancel here too; first answer wins</text>
+<text x="40" y="480" font-size="13" fill="#666">Illustration of task 01. Timings are the simulator's: stall 0.65-1.8 s, pick-off 0.15-0.5 s after a jump.</text>
+</svg>

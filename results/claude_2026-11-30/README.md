@@ -6,7 +6,28 @@ sees the simulator, the faults or the reference bots. 2 runs per (model, task,
 prompt). Scoring: 10 episodes x 120 s on held-out seeds 1000-1009.
 Raw numbers: `scores.jsonl`. Code each agent wrote: `bots/`.
 
-## t01 cancel behind slow request (pick-offs, lower is better; run 1 / run 2)
+## t01 with 5 runs per cell (supersedes the 2-run table below)
+
+`scores_t01_5runs.jsonl`, all 40 bots re-scored in one pass with the uptime metric.
+
+| model | plain: median pick-offs (range) | hinted: median (range) |
+|-------|------|------|
+| Fable 5.2 | 27 (23-47) | 1 (0-2) |
+| Opus 5.5 | 55 (29-70) | 0 (0-3) |
+| Sonnet 5.5 | 29 (23-39) | 1 (0-4) |
+| Haiku 5.5 | 42 (2 of 5 crashed, uptime 0) | 2 (0-17) |
+| naive baseline | 35 | |
+| reference bot | 13 | |
+
+Same bot scores differ a little between passes (real-time simulator): the
+reference bot scored 8 in the first pass and 13 here.
+
+## t02 after the harder version (`scores_t02_v2.jsonl`)
+
+Informed taker keeps sweeping the side for 1.5 s after a race fill. Naive cap:
+241 s over cap; every Claude run 0 to 5 s. Still not discriminative.
+
+## First pass: t01 (pick-offs, lower is better; run 1 / run 2)
 
 | model | plain prompt | hinted prompt |
 |-------|--------------|---------------|

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<rect width="1600" height="640" fill="#0b0f14"/>
+<line x1="90" x2="1540" y1="570.0" y2="570.0" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="575.0" fill="#5b6b7c" font-size="15" text-anchor="end">0.41</text>
+<line x1="90" x2="1540" y1="535.4" y2="535.4" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="540.4" fill="#5b6b7c" font-size="15" text-anchor="end">0.42</text>
+<line x1="90" x2="1540" y1="500.8" y2="500.8" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="505.8" fill="#5b6b7c" font-size="15" text-anchor="end">0.43</text>
+<line x1="90" x2="1540" y1="466.2" y2="466.2" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="471.2" fill="#5b6b7c" font-size="15" text-anchor="end">0.44</text>
+<line x1="90" x2="1540" y1="431.5" y2="431.5" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="436.5" fill="#5b6b7c" font-size="15" text-anchor="end">0.45</text>
+<line x1="90" x2="1540" y1="396.9" y2="396.9" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="401.9" fill="#5b6b7c" font-size="15" text-anchor="end">0.46</text>
+<line x1="90" x2="1540" y1="362.3" y2="362.3" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="367.3" fill="#5b6b7c" font-size="15" text-anchor="end">0.47</text>
+<line x1="90" x2="1540" y1="327.7" y2="327.7" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="332.7" fill="#5b6b7c" font-size="15" text-anchor="end">0.48</text>
+<line x1="90" x2="1540" y1="293.1" y2="293.1" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="298.1" fill="#5b6b7c" font-size="15" text-anchor="end">0.49</text>
+<line x1="90" x2="1540" y1="258.5" y2="258.5" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="263.5" fill="#5b6b7c" font-size="15" text-anchor="end">0.50</text>
+<line x1="90" x2="1540" y1="223.8" y2="223.8" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="228.8" fill="#5b6b7c" font-size="15" text-anchor="end">0.51</text>
+<line x1="90" x2="1540" y1="189.2" y2="189.2" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="194.2" fill="#5b6b7c" font-size="15" text-anchor="end">0.52</text>
+<line x1="90" x2="1540" y1="154.6" y2="154.6" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="159.6" fill="#5b6b7c" font-size="15" text-anchor="end">0.53</text>
+<line x1="90" x2="1540" y1="120.0" y2="120.0" stroke="#1c2530" stroke-width="1"/>
+<text x="76" y="125.0" fill="#5b6b7c" font-size="15" text-anchor="end">0.54</text>
+<rect x="1025.5" y="120" width="356.4" height="450" fill="#ff3b3b" opacity="0.13"/>
+<text x="1035.5" y="146" fill="#ff6b6b" font-size="17">cancel request stalled 1.52 s</text>
+<line x1="239.1" x2="239.1" y1="120" y2="570" stroke="#e6edf3" stroke-dasharray="4 6" opacity="0.5"/>
+<text x="229.1" y="558" fill="#9aa7b4" font-size="15" text-anchor="end">price jump</text>
+<line x1="640.7" x2="640.7" y1="120" y2="570" stroke="#e6edf3" stroke-dasharray="4 6" opacity="0.5"/>
+<text x="630.7" y="558" fill="#9aa7b4" font-size="15" text-anchor="end">price jump</text>
+<line x1="1057.9" x2="1057.9" y1="120" y2="570" stroke="#e6edf3" stroke-dasharray="4 6" opacity="0.5"/>
+<text x="1047.9" y="558" fill="#9aa7b4" font-size="15" text-anchor="end">price jump</text>
+<line x1="90.0" x2="250.5" y1="431.5" y2="431.5" stroke="#338ced" stroke-width="5" stroke-linecap="round"/>
+<line x1="90.0" x2="250.5" y1="293.1" y2="293.1" stroke="#e76624" stroke-width="5" stroke-linecap="round"/>
+<line x1="264.1" x2="655.1" y1="362.3" y2="362.3" stroke="#338ced" stroke-width="5" stroke-linecap="round"/>
+<line x1="279.6" x2="655.1" y1="223.8" y2="223.8" stroke="#e76624" stroke-width="5" stroke-linecap="round"/>
+<line x1="666.4" x2="1382.2" y1="500.8" y2="500.8" stroke="#338ced" stroke-width="5" stroke-linecap="round"/>
+<line x1="681.0" x2="1162.5" y1="362.3" y2="362.3" stroke="#e76624" stroke-width="5" stroke-linecap="round"/>
+<line x1="1399.5" x2="1431.3" y1="535.4" y2="535.4" stroke="#338ced" stroke-width="5" stroke-linecap="round"/>
+<line x1="1415.0" x2="1431.3" y1="396.9" y2="396.9" stroke="#e76624" stroke-width="5" stroke-linecap="round"/>
+<line x1="1442.8" x2="1540.0" y1="293.1" y2="293.1" stroke="#338ced" stroke-width="5" stroke-linecap="round"/>
+<line x1="1458.3" x2="1540.0" y1="154.6" y2="154.6" stroke="#e76624" stroke-width="5" stroke-linecap="round"/>
+<polyline points="104.2,390.5 127.7,399.6 151.3,394.9 175.0,389.8 198.7,396.4 222.4,398.3 246.6,288.5 269.9,302.4 293.4,309.0 317.1,305.8 340.5,313.6 364.3,303.3 387.9,300.3 411.5,295.4 435.5,296.0 458.9,296.6 482.5,300.8 506.0,299.1 529.6,291.1 553.2,289.8 576.8,294.6 600.7,293.3 624.3,280.0 647.9,439.9 671.6,452.2 695.1,451.1 718.5,448.4 742.1,448.4 765.9,448.0 789.1,446.8 813.2,449.2 836.7,442.0 860.3,425.8 883.9,430.1 907.4,424.5 931.0,426.5 954.7,442.5 978.3,444.1 1001.8,458.4 1025.5,476.0 1049.1,484.4 1065.1,276.7 1072.8,277.1 1096.4,287.5 1120.9,284.3 1144.6,281.8 1168.2,276.9 1191.8,263.5 1215.4,249.1 1239.1,256.2 1264.5,248.8 1286.1,247.5 1309.8,247.6 1333.4,245.0 1357.0,237.2 1380.5,231.0 1404.3,225.6 1428.3,233.4 1451.4,226.3 1475.2,228.0 1498.5,242.1 1521.7,227.8" fill="none" stroke="#3ddc97" stroke-width="2.5"/>
+<circle cx="1162.5" cy="362.3" r="11" fill="none" stroke="#ff3b3b" stroke-width="3"/>
+<text x="1180.5" y="348.3" fill="#ff6b6b" font-size="17">picked off: sell @ 0.47, fair 0.495</text>
+<text x="90" y="52" fill="#e6edf3" font-size="30" font-weight="700">Demo code works. Production code gets picked off.</text>
+<text x="90" y="84" fill="#9aa7b4" font-size="17">trading-reliability-bench · one real simulator episode · <tspan fill="#3ddc97">fair</tspan>  <tspan fill="#338ced">our bid</tspan>  <tspan fill="#e76624">our ask</tspan></text>
+<text x="1540" y="616" fill="#5b6b7c" font-size="15" text-anchor="end">time (s) 11.2 → 17.4</text>
+</svg>
